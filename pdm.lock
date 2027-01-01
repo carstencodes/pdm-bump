@@ -5,7 +5,7 @@
 groups = ["default", "checkstyle", "formatting", "release", "static-code-analysis", "test"]
 strategy = []
 lock_version = "4.6.0"
-content_hash = "sha256:e99f6cc9c8e4ea20d2ff4a0279a957242e06e1ebd01e60e93358841380d9547c"
+content_hash = "sha256:7efbfbe12945782db2ad4fb1b370448b5d853cf0642beff39bf47ef0f0db24da"
 
 [[metadata.targets]]
 requires_python = ">=3.11"
@@ -1429,7 +1429,7 @@ files = [
 
 [[package]]
 name = "pdm"
-version = "2.29.8"
+version = "2.30.1"
 requires_python = ">=3.10"
 summary = "A modern Python package and dependency manager supporting the latest PEP standards"
 dependencies = [
@@ -1458,8 +1458,8 @@ dependencies = [
     "virtualenv>=20",
 ]
 files = [
-    {file = "pdm-2.29.8-py3-none-any.whl", hash = "sha256:8074e77113916332ff39a7a8c466e6478a48de8b000bf3221cf0373cef7b0bf4"},
-    {file = "pdm-2.29.8.tar.gz", hash = "sha256:be2299898a4e3eeca88fcc7eb5dfa6e6bc882e619936cad8205710c23ac45305"},
+    {file = "pdm-2.30.1-py3-none-any.whl", hash = "sha256:122a98e5088d6c0772034c150172bf9aaea565485ec175a97f2ab619cd3d02f7"},
+    {file = "pdm-2.30.1.tar.gz", hash = "sha256:4dde46ea7d011fc038497e3cdec1d7d0b52aafd150107621a7bd886f782ffb99"},
 ]
 
 [[package]]
