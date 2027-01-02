@@ -150,37 +150,12 @@ class Version:
     def __eq__(self, other: Any) -> bool:
         if not isinstance(other, Version):
             raise ValueError(f"{other} must be an instance of Version")
-        other_version: Version = cast("Version", other)
-        return (
-            self.epoch == other.epoch
-            and self.release == other_version.release
-            and self.preview == other_version.preview
-            and self.post == other_version.post
-            and self.dev == other_version.dev
-            and self.local == other_version.local
-        )
+        return BaseVersion(str(self)) == BaseVersion(str(other))
 
     def __lt__(self, other: Any) -> bool:
         if not isinstance(other, Version):
             raise ValueError(f"{other} must be an instance of Version")
-        other_version: Version = cast("Version", other)
-        my_data = (
-            self.epoch,
-            self.release,
-            self.preview,
-            self.post,
-            self.dev,
-            self.local,
-        )
-        other_data = (
-            other_version.epoch,
-            other_version.release,
-            other_version.preview,
-            other_version.post,
-            other_version.dev,
-            other_version.local,
-        )
-        return my_data < other_data
+        return BaseVersion(str(self)) < BaseVersion(str(other))
 
     def __str__(self) -> str:
         return Pep440VersionFormatter().format(self)

@@ -705,3 +705,30 @@ class FormatVersionTest(unittest.TestCase):
 @final
 class RoundtripTest(unittest.TestCase):
     pass  # TODO implement
+
+
+@parameterize(
+    ("before", "after"),
+    [
+        ("1.0.dev1", "1.0a1"),
+        ("1.0a1", "1.0"),
+        ("1.0", "1.0.post1"),
+        ("1.0.post1.dev1", "1.0.post1"),
+        ("1.0", "1.0+build"),
+        ("1.0+build.2", "1.0+build.10"),
+    ],
+)
+def test_order_mixed_versions(before: str, after: str) -> None:
+    earlier = Version.from_string(before)
+    later = Version.from_string(after)
+    assert earlier < later
+    assert later > earlier
+    assert earlier != later
+
+
+def test_equivalent_preview_labels() -> None:
+    alpha = Version(preview=("alpha", 1))
+    short = Version(preview=("a", 1))
+    assert alpha == short
+    assert not alpha < short
+    assert not short < alpha
