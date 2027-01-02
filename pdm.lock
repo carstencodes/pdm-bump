@@ -5,7 +5,7 @@
 groups = ["default", "checkstyle", "formatting", "release", "static-code-analysis", "test"]
 strategy = []
 lock_version = "4.6.0"
-content_hash = "sha256:e99f6cc9c8e4ea20d2ff4a0279a957242e06e1ebd01e60e93358841380d9547c"
+content_hash = "sha256:307c42071773a5a41a1d7d1b01c829822ba1a4f9aae3edb0b804bdfaad64e777"
 
 [[metadata.targets]]
 requires_python = ">=3.11"
@@ -2282,13 +2282,10 @@ files = [
 
 [[package]]
 name = "vulture"
-version = "2.16"
-requires_python = ">=3.9"
+version = "2.18"
+requires_python = ">=3.11"
 summary = "Find dead code"
-dependencies = [
-    "tomli>=1.1.0; python_version < \"3.11\"",
-]
 files = [
-    {file = "vulture-2.16-py3-none-any.whl", hash = "sha256:6e0f1c312cef1c87856957e5c2ca9608834a7c794c2180477f30bf0e4cc58eee"},
-    {file = "vulture-2.16.tar.gz", hash = "sha256:f8d9f6e2af03011664a3c6c240c9765b3f392917d3135fddca6d6a68d359f717"},
+    {file = "vulture-2.18-py3-none-any.whl", hash = "sha256:98307ddb3bdc67156fcd524aed763d74c7f1ca8d3972cf424274f965cdc76454"},
+    {file = "vulture-2.18.tar.gz", hash = "sha256:988d5b6c77ecc6260ac4f344cb287358a4f3099fe058485b8c91ed9839729509"},
 ]
